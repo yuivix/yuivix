@@ -2,9 +2,7 @@
 ---
 <p dir="auto">
 Software engineer graduate looking to further his understanding and practice of system design and architecture. I'm also interested in applications that use cloud software whilst balancing practices like optimization
-
-
-Here are some ideas to get you started:
+---
 <h2> 🛠️ &nbsp;Tech Stack</h2>
 <p align="left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" alt="java" width="45" height=45"/>
