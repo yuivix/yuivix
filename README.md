@@ -1,5 +1,4 @@
 ## Hi there, Ry here 👋
----
 <p dir="auto">
 Software engineer graduate looking to further his understanding and practice of system design and architecture. I'm also interested in applications that use cloud software whilst balancing practices like optimization
 ---
